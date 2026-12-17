@@ -4,7 +4,7 @@
 
 |---------+-------------------------------------------|
 | source  | git:https://github.com/fukamachi/rove.git |
-| commit  | 1862bad                                   |
+| commit  | 7d165c2                                   |
 | systems | rove                                      |
 |---------+-------------------------------------------|
    
